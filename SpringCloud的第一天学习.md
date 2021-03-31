@@ -1,5 +1,4 @@
-# SpringCloud的第一天学习
-## Cloud 的常用组件
+# Cloud 的常用组件
 > 注册与发现中心
 >> zuul(已经不再更新)   
 >> zookeeper  
